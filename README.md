@@ -1,3 +1,13 @@
+> **Submission notes:** See [`CASE_STUDY.md`](CASE_STUDY.md) for the write-up and evaluation, [`summarise.py`](summarise.py) and [`evaluate.py`](evaluate.py) for the pipeline and scorer, and [`summaries/`](summaries/) (`v1.jsonl` and `v2.jsonl`) for the generated summaries.
+>
+> **Run:**
+> ```bash
+> uv run python summarise.py v1 --limit 22
+> uv run python summarise.py v2 --limit 22
+> uv run python evaluate.py v1
+> uv run python evaluate.py v2
+> ```
+
 # DS Take-Home: Company Summaries
 
 **tl;dr:** Build a system that writes a short summary of a company, then write a case study on how you built it and how you know it works. We give you 50 companies, and you can use all of them or just a sample. Plan for 6 to 8 hours, ideally over a weekend. Free LLM APIs are all you need.
